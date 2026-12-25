@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "KYAU Cover Page Generator",
+  "short_name": "KYAU Cover",
+  "description": "Unofficial student-made assignment and lab report cover pages for Khwaja Yunus Ali University students.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#14603a",
+  "background_color": "#ffffff",
+  "lang": "en",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
